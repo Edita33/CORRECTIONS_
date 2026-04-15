@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Projet ecommscript 1.0</title>
+    <style>
+    body {
+        font-size: 36px;
+    }
+
+    #objectifs {
+        width: 90%;
+        border: solid 1px rgba(128, 128, 128, 0.28);
+        border-radius: 8px;
+        margin-top: 10%;
+        margin-left: 4%;
+    }
+
+    button {
+        width: 200px;
+        height: 40px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    </style>
+</head>
+<body>
+    
+    <button onclick="retour()">RETOUR</button>
+   <button onclick="backoffice()">Back-Office</button>
+
+<div id="objectifs">
+
+    <p>
+
+        S'entrainer en algorithme de base pour Javascript, découvir les tableaux et tableaux data (multidimensionnel)...<br>
+        Prendre connaissance de la différence entre Node JS et javaScript DOM (vanilla).<br>
+        Les fichiers JSON, CSV.<br>
+        Progressivement nous revenons vers PHP pour réaliser le lien entre javascript et PHP.<br>
+        NB : Faire attention au CSS "Repsonsif" / "Adaptatif", car il n'y aura pas forcément de cours sur le sujet. Vous devez observer le code source.
+
+    </p>
+
+    <p>
+        PHP new MySQLI, php Objet, PhP PDO... voilà le parcours que nous avons passé pour arriver vers une application ecommerce front-office et back_office...
+    </p>
+
+    <p>
+        Le <b>"back-office"</b> n'est pas censé se trouver disponible (en lien) sur l'application. Pour des raisons de sécurité essentiellement (ping robot et autres...).<br>
+        le "Mon Compte" est le back-office utilisateur, en générale on le retrouve souvent attaché au site web par un lien.
+    </p>
+
+</div>
+
+
+<script>
+    function retour() {
+        window.location.href = "index.php?retour";
+    }
+
+    function backoffice() {
+         window.location.href = "admin_company/";       
+    }
+
+</script>
+
+</body>
+</html>

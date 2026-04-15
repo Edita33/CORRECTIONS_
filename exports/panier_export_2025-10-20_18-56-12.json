@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "libelle": "T-Shirt Cool",
+        "prix": 19.99
+    },
+    {
+        "id": 2,
+        "libelle": "Casquette Stylish",
+        "prix": 14.99
+    },
+    {
+        "id": 6,
+        "libelle": "Tunique m\u00e9dicale",
+        "prix": 89.99
+    },
+    {
+        "id": 4,
+        "libelle": "Bretelles",
+        "prix": 39.99
+    },
+    {
+        "id": 3,
+        "libelle": "Chaussures de Sport",
+        "prix": 59.99
+    }
+]
